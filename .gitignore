@@ -1,0 +1,11 @@
+/bin/
+/obj/
+/.vs/
+*.lnk
+*.user
+*.suo
+*.log
+*.tmp
+.env
+.env.*
+side-buttons.txt
